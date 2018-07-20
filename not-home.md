@@ -1,1 +1,0 @@
-not support image url without extension!!!
