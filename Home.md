@@ -1,7 +1,11 @@
+![test111](https://note.youdao.com/yws/res/7269/WEBRESOURCEd895109def63d52d7484ad08a12632eb)
+
+
+
 <h1 id="1-">1 基础</h1>
 <h3 id="1-1-jvm-">1.1 jvm 内存区域</h3>
 <ul>
-<li><img alt="image" src="https://note.youdao.com/yws/res/7269/WEBRESOURCEd895109def63d52d7484ad08a12632eb"></li>
+<li><img alt="image" src="![test](https://note.youdao.com/yws/res/7269/WEBRESOURCEd895109def63d52d7484ad08a12632eb)"></li>
 <li><p><img alt="image" src="https://i.stack.imgur.com/ldFRR.png"></p>
 </li>
 <li><p>oom</p>
